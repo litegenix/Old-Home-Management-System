@@ -510,10 +510,6 @@ We welcome contributions! Here's how you can help:
 - **Documentation**: See `PROJECT_DOCUMENTATION.md`
 - **Quick Start**: See `QUICK_START_GUIDE.md`
 - **Issues**: Submit via GitHub Issues
-- **Email**: support@oldhome.com
-- **FAQ**: Check Wiki section
-
----
 
 ## 📄 License
 
@@ -542,20 +538,16 @@ of this software and associated documentation files...
 
 ## 📊 Project Statistics
 
-![GitHub Stars](https://img.shields.io/github/stars/yourusername/old-home-management)
-![GitHub Forks](https://img.shields.io/github/forks/yourusername/old-home-management)
-![GitHub Issues](https://img.shields.io/github/issues/yourusername/old-home-management)
-![GitHub License](https://img.shields.io/github/license/yourusername/old-home-management)
+![GitHub Stars](https://img.shields.io/github/stars/litegenix/old-home-management)
+![GitHub Forks](https://img.shields.io/github/forks/litegenix/old-home-management)
+![GitHub Issues](https://img.shields.io/github/issues/litegenix/old-home-management)
+![GitHub License](https://img.shields.io/github/license/litegenix/old-home-management)
 
 ---
 
-## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/old-home-management&type=Date)](https://star-history.com/#yourusername/old-home-management&Date)
 
----
-
-**Made with ❤️ for better elderly care**
+**Made for better elderly care**
 
 ---
 
